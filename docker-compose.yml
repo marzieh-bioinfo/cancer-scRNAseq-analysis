@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  scrna:
+    build: .
+    ports:
+      - "8888:8888"
+    volumes:
+      - ~/cancer_sc_project/data:/app/data
+      - ~/cancer_sc_project/notebooks:/app/notebooks
+    environment:
+      - JUPYTER_TOKEN=scrna2024

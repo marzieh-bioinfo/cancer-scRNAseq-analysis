@@ -1,0 +1,21 @@
+# Large files
+*.h5ad
+*.h5
+*.zip
+*.gz
+*.tar
+*.tar.gz
+*.mtx
+
+# Data folders
+data/
+tar/
+notebooks/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
